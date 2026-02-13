@@ -1,0 +1,13 @@
+{
+  "$schema": "https://langchain-ai.github.io/langgraph/schemas/langgraph.schema.json",
+  "dependencies": ["."],
+  "graphs": {
+    "migration_orchestrator": "./src/graphs.py:migration_orchestrator",
+    "impact_analysis": "./src/graphs.py:impact_analysis",
+    "entry_point_tracer": "./src/graphs.py:entry_point_tracer",
+    "migration_coordinator": "./src/workflows/migration_coordinator.py:migration_coordinator",
+    "domain_processor": "./src/workflows/domain_processor.py:domain_processor",
+    "story_executor": "./src/workflows/story_executor.py:story_executor"
+  },
+  "env": ".env"
+}
